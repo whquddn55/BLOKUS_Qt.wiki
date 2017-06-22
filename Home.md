@@ -1,7 +1,7 @@
 #**Welcome to the BLOKUS_Qt wiki**
 
 ##  **Roadmap**
-![Roadmap](http://img.youtube.com/vi/c50qncBSJ8w/0.jpg)
+![Roadmap](https://user-images.githubusercontent.com/26822105/27424050-bde62e88-576e-11e7-8118-c9c3dae12153.png)
 
 ## **ABOUT PROJECT**
 
